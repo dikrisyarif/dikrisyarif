@@ -5,7 +5,7 @@
 - 🔭 **Currently focusing on:** Enterprise .NET & .NET Framework Architecture, Microservices, Distributed Workflows (Temporal), and Scalable RESTful APIs
 - 👨‍💻 **Leadership:** Leading a team of 7 developers on legacy-to-modern core system migrations and enterprise API orchestration
 - 🌱 **Open to:** Senior Backend / Full-Stack / Tech Lead opportunities (Remote or Relocation to Malaysia / MENA)
-- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/dikri-syarif-h-57662927b) | dikrisyarifh@gmail.com
+- 📫 **Reach me:** [LinkedIn](https://linkedin.com/in/dikrisyarif) | dikrisyarifh@gmail.com
 
 ---
 
